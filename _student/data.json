@@ -1,0 +1,321 @@
+{
+  "sections": [
+    {
+      "group": "学生作品",
+      "name": "广告&宣传片",
+      "items": [
+        {
+          "title": "《百变”星“伙伴》",
+          "description": "在AI快速发展的今天，你是否还在为没有趁手的AI工具而烦恼？那讯飞星火就是你最好的百变新伙伴！",
+          "link": "https://www.xinpianchang.com/a13315631?from=webShare&channel=copyLink&token=pYcTkZ71T82rCawf4io6YO",
+          "cover": "assets/cover/01-01.jpg",
+          "has_cover": true,
+          "category": "商业广告",
+          "highlights": "当你烦恼时，讯飞星火会成为你的小助理、小画家、小医生…… 本片通过真人演绎将讯飞星火拟人化，从三个最常见的生活场景切入，多维度满足用户的需求，成为用户的得力伙伴。",
+          "background": "",
+          "shooting": [],
+          "extra_lines": [
+            "符合当下短视频审美，用「痛点场景+解决方案」钩住注意力 ；具象化AI分身概念，增强记忆点 ；段落式拍摄的手法，高速节奏适配短视频算法推荐机制，关键信息3秒一爆点。"
+          ],
+          "embeds": [],
+          "images": [],
+          "pdfs": [],
+          "timecode": ""
+        },
+        {
+          "title": "《四季更迭  百年润发》",
+          "description": "本片采用定格动画的创作手法，用植物在秀发上生长的意象体现植物养护的产品特性。藤蔓攀爬间抚平纠缠分叉，四季更迭间滋养沉睡发根。植物养护让发丝成为生机盎然的自然画布，犹如百年润发陪你走过四季。",
+          "link": "https://www.xinpianchang.com/a13263384?from=webShare&channel=copyLink&token=2hckJh1TaZOpfXOTX2SYhAX",
+          "cover": "assets/cover/01-02.jpg",
+          "has_cover": true,
+          "category": "商业广告",
+          "highlights": "用写意的方式描绘抽象的植物养护概念，采用「视觉-听觉」联觉体验描绘四季变化。四季轮转化作植物生长，百年润发以自然精粹养护秀发。",
+          "background": "",
+          "shooting": [],
+          "extra_lines": [],
+          "embeds": [],
+          "images": [],
+          "pdfs": [],
+          "timecode": "00:00:23:17"
+        },
+        {
+          "title": "《哈尔滨二十四时》",
+          "description": "拍摄哈尔滨的 24 小时，由时间点来区分章节，通过碎片化的画 面剪切，来展现不同时间，不同地点，不同主题，不同年龄段的人的 不同生活状态和城市风光。",
+          "link": "https://www.xinpianchang.com/a13262842?from=webShare&channel=copyLink&token=3As8DIS5sfqKtELF2gCPd4",
+          "cover": "assets/cover/01-03.jpg",
+          "has_cover": true,
+          "category": "城市快剪宣传片",
+          "highlights": "拍摄哈尔滨的24小时，由时间点来区分章节，通过碎片化的画 面剪切，来展现不同时间，不同地点，不同主题，不同年龄段的人的 不同生活状态和城市风光。",
+          "background": "围绕龙江人、龙江事、龙江情、龙江景，展现黑龙江创新发展新 成就、宜居龙江新风貌、绿色龙江新风尚、文明创建新成果、龙江环 境新生态等方面内容。可见重点在于需要通过展现人、事、情、景来 展现“新”。所以将视频的着眼点放在文化和创新两个词之上。",
+          "shooting": [
+            "选题：美食、市井生活、交通、工业、科技、文化（音乐、多元、 开放的文化）",
+            "时长：三分钟以内",
+            "分五个章节，每个章节30秒左右"
+          ],
+          "extra_lines": [
+            "视频具体拍摄："
+          ],
+          "embeds": [],
+          "images": [
+            {
+              "local": "assets/content/01-03-01.jpg",
+              "caption": ""
+            }
+          ],
+          "pdfs": [
+            {
+              "name": "《哈尔滨的24小时》.pdf"
+            }
+          ],
+          "timecode": ""
+        },
+        {
+          "title": "《”吃人“》",
+          "description": "网络暴力公益宣传片——《吃人》通过动画的方式展现了当代网络暴力对于人的伤害。",
+          "link": "https://www.xinpianchang.com/a13317391?from=webShare&channel=copyLink&token=46MJAP1pyESS1S1xDvAfg7a",
+          "cover": "assets/cover/01-04.jpg",
+          "has_cover": true,
+          "category": "公益广告",
+          "highlights": "",
+          "background": "",
+          "shooting": [],
+          "extra_lines": [],
+          "embeds": [],
+          "images": [],
+          "pdfs": [],
+          "timecode": "00:00:01:09"
+        }
+      ]
+    },
+    {
+      "group": "学生作品",
+      "name": "纪录片&专题片",
+      "items": [
+        {
+          "title": "《冰城之歌》",
+          "description": "纪录片《冰城之歌》讲述的是一群来自五湖四海热爱戏剧的人如何从无到有创作出一场动人的音乐剧的故事。",
+          "link": "https://www.xinpianchang.com/a13317403?from=webShare&channel=copyLink&token=2AnL8xdzAz84fb5Fo4rg0k2",
+          "cover": "assets/cover/02-01.jpg",
+          "has_cover": true,
+          "category": "纪录片",
+          "highlights": "",
+          "background": "",
+          "shooting": [],
+          "extra_lines": [],
+          "embeds": [],
+          "images": [],
+          "pdfs": [],
+          "timecode": "00:00:19:04"
+        },
+        {
+          "title": "《AI到来，你怎么看》",
+          "description": "2023年ChatGPT闯入大众视野，让人工智能成为大众热议的话题。通过采访不同专业的大学生，了解他们对人工智能的看法。",
+          "link": "https://www.xinpianchang.com/a13315634?from=webShare&channel=copyLink&token=1ApHFEKsthP1Ect5siPdrO",
+          "cover": "assets/cover/02-02.jpg",
+          "has_cover": true,
+          "category": "专题片",
+          "highlights": "",
+          "background": "",
+          "shooting": [],
+          "extra_lines": [],
+          "embeds": [],
+          "images": [],
+          "pdfs": [],
+          "timecode": "00:00:17:18"
+        },
+        {
+          "title": "新闻主持——黑龙江省博物馆五一活动",
+          "description": "东北农业大学的志愿者在黑龙江省博物馆进行志愿活动，记者跟随她们的脚步，了解她们的工作。",
+          "link": "https://www.xinpianchang.com/a13323925?from=webShare&channel=copyLink&token=10oMmb1qildS20FM8P3XTsP8",
+          "cover": "assets/cover/02-03.jpg",
+          "has_cover": true,
+          "category": "专题片",
+          "highlights": "",
+          "background": "",
+          "shooting": [],
+          "extra_lines": [],
+          "embeds": [],
+          "images": [],
+          "pdfs": [],
+          "timecode": "00:00:36:19"
+        },
+        {
+          "title": "《秋实人家》",
+          "description": "每一寸黑土，都藏着东北人骨子里的踏实与热望。这个秋天，我们在859农场，跟随张丰的身影，走进稻谷的一生。看镰刀与机械共舞，听稻粒在烘干机中低语，直到米香溢出仓门。纪录片《秋实人家》，用最朴素的镜头，还原秋收背后那些被汗水浸透、被阳光晒暖的日常——那是土地写给人的情书，也是人回馈土地的诺言。",
+          "link": "https://www.xinpianchang.com/a13806106?from=webShare&channel=copyLink",
+          "cover": "assets/cover/02-04-lossless.webp",
+          "has_cover": true,
+          "category": "纪录片",
+          "highlights": "",
+          "background": "",
+          "shooting": [],
+          "extra_lines": [],
+          "embeds": [],
+          "images": [],
+          "pdfs": [],
+          "timecode": ""
+        }
+      ]
+    },
+    {
+      "group": "学生作品",
+      "name": "MV",
+      "items": [
+        {
+          "title": "《不醉不会》",
+          "description": "跟随女主从白日的探索步履闯入夜色中的迷醉世界，用快节奏的剪辑与歌曲适配。重拍《不醉不会》MV，用视听审美和表现力，诠释“醉眼看世界”的肆意与浪漫。",
+          "link": "https://www.xinpianchang.com/a13317501?from=webShare&channel=copyLink&token=QnyIc17BO4d91MPQ17Pv0c",
+          "cover": "assets/cover/03-01.jpg",
+          "has_cover": true,
+          "category": "MV",
+          "highlights": "",
+          "background": "",
+          "shooting": [],
+          "extra_lines": [],
+          "embeds": [],
+          "images": [],
+          "pdfs": [],
+          "timecode": "00:03:27:11"
+        },
+        {
+          "title": "《一亭万象》",
+          "description": "穿梭于中国亭园，从朝至暮记录时光流转，走遍园内三十六座亭台，运用延时摄影捕捉光影变幻，搭配恢弘大气的配乐混剪成片，造就《一亭万象》。",
+          "link": "https://www.xinpianchang.com/a13317503?from=webShare&channel=copyLink&token=Vj1QD243jnF2gD5kj2j4BWi",
+          "cover": "assets/cover/03-02.jpg",
+          "has_cover": true,
+          "category": "混剪",
+          "highlights": "",
+          "background": "",
+          "shooting": [],
+          "extra_lines": [],
+          "embeds": [],
+          "images": [],
+          "pdfs": [],
+          "timecode": "00:00:02:12"
+        }
+      ]
+    },
+    {
+      "group": "学生作品",
+      "name": "短视频&短剧",
+      "items": [
+        {
+          "title": "《吾心安处是吾乡》",
+          "description": "聚焦三农主题，微短剧《吾心安处是吾乡》以大学生村官为叙事核心，探寻主人公扎根乡土、深耕助农事业的初心，记录她化解村民质疑，赢得大家信任的乡村故事。",
+          "link": "https://www.xinpianchang.com/a13317498?from=webShare&channel=copyLink&token=1CSAH713wiHE2tfvxW1QZ8qS",
+          "cover": "assets/cover/04-01.jpg",
+          "has_cover": true,
+          "category": "微短剧",
+          "highlights": "",
+          "background": "",
+          "shooting": [],
+          "extra_lines": [
+            "获奖信息：大学生网络文化节省三等奖"
+          ],
+          "embeds": [],
+          "images": [
+            {
+              "local": "assets/content/04-01-01-lossless.webp",
+              "caption": "获奖证书：大学生网络文化节省三等奖"
+            }
+          ],
+          "pdfs": [],
+          "timecode": "00:00:02:09"
+        },
+        {
+          "title": "做一只聪明小狗有多难？",
+          "description": "以爱犬Coco为主角，《做一只小狗有多难》通过主人旁白，诉说聪明小狗的诸多身不由己，愿小狗不用刻意懂事，只管自在快乐。",
+          "link": "https://www.xinpianchang.com/a13317497?from=webShare&channel=copyLink&token=3eJGpHViMQdRBZC539Ky5v",
+          "cover": "assets/cover/04-02.jpg",
+          "has_cover": true,
+          "category": "短视频",
+          "highlights": "",
+          "background": "",
+          "shooting": [],
+          "extra_lines": [],
+          "embeds": [],
+          "images": [],
+          "pdfs": [],
+          "timecode": "00:01:03:26"
+        },
+        {
+          "title": "哈尔滨本地人的一日游",
+          "description": "本地人照着游客攻略打卡哈尔滨，逛特色地标、品尝东北风味美食，用别样视角解锁家乡，为哈尔滨文旅发声，助力家乡文旅宣传。",
+          "link": "https://www.xinpianchang.com/a13317500?from=webShare&channel=copyLink&token=3cEquS4EqRaeTytrR1ELm5K",
+          "cover": "assets/cover/04-03.jpg",
+          "has_cover": true,
+          "category": "短视频",
+          "highlights": "",
+          "background": "",
+          "shooting": [],
+          "extra_lines": [],
+          "embeds": [],
+          "images": [],
+          "pdfs": [],
+          "timecode": "00:00:00:00"
+        },
+        {
+          "title": "《你在哪》",
+          "description": "微短剧《你在哪》，借助视频通话的独特形式推进剧情。一段诡异的告别视频，让主角误以为患抑郁症的室友遭遇不测，他通过多方视频连线寻找线索，慢慢拼凑出室友失踪的真相。",
+          "link": "https://www.xinpianchang.com/a13317499?from=webShare&channel=copyLink&token=35YZyf1TRMZd3yWyp91fz1Or",
+          "cover": "assets/cover/04-04.jpg",
+          "has_cover": true,
+          "category": "微短剧",
+          "highlights": "",
+          "background": "",
+          "shooting": [],
+          "extra_lines": [],
+          "embeds": [],
+          "images": [],
+          "pdfs": [],
+          "timecode": "00:00:01:19"
+        }
+      ]
+    },
+    {
+      "group": "学生作品",
+      "name": "声音设计&配音",
+      "items": [
+        {
+          "title": "音效设计—— 蜘蛛侠：平行宇宙",
+          "description": "对电影《蜘蛛侠：平行宇宙》片段的音效设计，片中音效、音乐均为后期制作。",
+          "link": "https://www.xinpianchang.com/a13315632?from=webShare&channel=copyLink&token=2zHnQt3KP3Ld3fGVMQ3MoFLB",
+          "cover": "assets/cover/05-01.jpg",
+          "has_cover": true,
+          "category": "音效设计",
+          "highlights": "",
+          "background": "",
+          "shooting": [],
+          "extra_lines": [
+            "视频画面取自电影蜘蛛侠：平行宇宙，视频内的全部声音均为后期制作。"
+          ],
+          "embeds": [],
+          "images": [
+            {
+              "local": "assets/content/05-01-01.jpg",
+              "caption": ""
+            }
+          ],
+          "pdfs": [],
+          "timecode": "00:01:05:16"
+        },
+        {
+          "title": "配音——游戏配音",
+          "description": "分别配音了王者荣耀、绝区零、原神和星穹铁道的片段。",
+          "link": "https://www.xinpianchang.com/a13323926?from=webShare&channel=copyLink",
+          "cover": "assets/cover/05-02.jpg",
+          "has_cover": true,
+          "category": "配音",
+          "highlights": "",
+          "background": "",
+          "shooting": [],
+          "extra_lines": [],
+          "embeds": [],
+          "images": [],
+          "pdfs": [],
+          "timecode": "00:00:01:07"
+        }
+      ]
+    }
+  ]
+}
